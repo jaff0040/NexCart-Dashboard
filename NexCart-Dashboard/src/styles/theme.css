@@ -1,0 +1,1088 @@
+
+/* =========================================================
+   NEXCART â€”  CYAN
+   Modern SaaS Dashboard Design System
+   Primary Cyan + Slate
+   Light Mode + Dark Mode
+   Typography: Roboto
+========================================================= */
+
+
+/* =========================================================
+   01. BRAND FOUNDATION
+========================================================= */
+
+:root {
+  /* Brand Colors */
+  --nc-primary: #00B8DB;
+  --nc-primary-hover: #0092B8;
+  --nc-primary-soft: #fde9e9;
+  --nc-primary-light: #55D5EB;
+  --nc-primary-dark: #0092B8;
+
+  /* Cyan Palette */
+  --nc-cyan: #00B8DB;
+  --nc-cyan-light: #55D5EB;
+  --nc-cyan-dark: #0092B8;
+  --nc-cyan-muted: #6CCBDD;
+
+  /* Cyan Effects */
+  --nc-cyan-rgb: 0 184 219;
+  --nc-gold-rgb: 0 184 219;
+  --nc-gold-glow: 0 0 24px rgb(0 184 219 / 12%);
+  --nc-gold-glow-strong: 0 0 28px rgb(0 184 219 / 22%);
+
+  /* Compatibility aliases */
+  --nc-gold: var(--nc-cyan);
+  --nc-gold-light: var(--nc-cyan-light);
+  --nc-gold-dark: var(--nc-cyan-dark);
+  --nc-gold-muted: var(--nc-cyan-muted);
+
+  /* Status Colors */
+  --nc-success: #00C950;
+  --nc-success-soft: #DCFCE7;
+
+  --nc-pending: #F0B100;
+  --nc-pending-soft: #FEF3C7;
+
+  --nc-error: #FB2C36;
+  --nc-error-soft: #FEE2E2;
+
+  --nc-info: #00B8DB;
+  --nc-info-soft: #E0F7FC;
+
+  /* Typography */
+  --nc-font: "Roboto", sans-serif;
+
+  /* Radius */
+  --nc-radius-sm: 6px;
+  --nc-radius-md: 10px;
+  --nc-radius-lg: 16px;
+  --nc-radius-xl: 24px;
+
+  /* Transitions */
+  --nc-transition: 200ms ease;
+  --nc-transition-slow: 350ms ease;
+
+  /* Layout */
+  --nc-sidebar-width: 260px;
+  --nc-navbar-height: 84px;
+}
+
+
+/* =========================================================
+   02. LIGHT THEME
+========================================================= */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Main Background */
+  --nc-page: #fcf8f8;
+
+  --nc-page-bg:
+    radial-gradient(
+      ellipse at 8% 0%,
+      rgb(0 184 219 / 7%),
+      transparent 34%
+    ),
+    radial-gradient(
+      ellipse at 95% 90%,
+      rgb(0 146 184 / 4%),
+      transparent 32%
+    ),
+    
+    #DCEAF7;
+
+  /* Surfaces */
+  --nc-card: #F7FCFF;
+  --nc-surface: #F7FCFF;
+  --nc-surface-secondary: #F8FAFC;
+  --nc-surface-elevated: #FFFFFF;
+
+  /* Navigation */
+  --nc-navbar-bg: rgb(247 252 255 / 94%);
+  --nc-sidebar-bg: #F7FCFF;
+  --nc-sidebar-active-bg: #E9F3FD;
+
+  /* Borders */
+  --nc-border: #0061c2;
+  --nc-border-color: #A5B4C3;
+  --nc-border-strong: #D1E5F2;
+  --nc-border-gold: rgb(0 184 219 / 25%);
+
+  /* Text */
+  --nc-text: #0F172B;
+  --nc-text-primary: #0F172B;
+  --nc-text-secondary: #585C63;
+  --nc-text-muted: #8B95A8;
+  --nc-text-inverse: #FFFFFF;
+
+  /* Hover */
+  --nc-hover-bg: #E9F3FD;
+  --nc-hover-border: #00B8DB;
+
+  /* Inputs */
+  --nc-input-bg: #FFFFFF;
+  --nc-input-text: #0F172B;
+  --nc-input-placeholder: #8B95A8;
+--nc-input-border: #8195A8;
+  --nc-input-focus: #00B8DB;
+
+  /* Tables */
+  --nc-table-header: #F8FAFC;
+  --nc-table-row: #F7FCFF;
+  --nc-table-row-hover: #E9F3FD;
+  --nc-table-border: #E9F3FD;
+
+  /* Shadows */
+  --nc-shadow-card:
+    0 4px 20px rgb(15 23 43 / 4%),
+    0 1px 3px rgb(15 23 43 / 3%);
+
+  --nc-shadow-hover:
+    0 12px 30px rgb(15 23 43 / 8%),
+    0 0 0 1px rgb(0 184 219 / 10%);
+
+  --nc-shadow-navbar:
+    0 2px 16px rgb(15 23 43 / 4%);
+
+  --nc-shadow-gold:
+    0 4px 18px rgb(0 184 219 / 14%);
+
+  /* Status Backgrounds */
+  --nc-success-bg: #DCFCE7;
+  --nc-pending-bg: #FEF3C7;
+  --nc-error-bg: #FEE2E2;
+  --nc-info-bg: #E0F7FC;
+
+  /* Interactive Backgrounds */
+  --nc-button-text: #0F172B;
+  --nc-outline-hover-bg: #E9F3FD;
+}
+
+
+/* =========================================================
+   03. DARK THEME
+========================================================= */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Main Background */
+  --nc-page: #141F30;
+
+  --nc-page-bg:
+    radial-gradient(
+      ellipse at 12% 0%,
+      rgb(0 184 219 / 10%),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 95% 85%,
+      rgb(0 146 184 / 5%),
+      transparent 32%
+    ),
+    #141F30;
+
+  /* Surfaces */
+  --nc-card: #1A2338;
+  --nc-surface: #1A2338;
+  --nc-surface-secondary: #202C43;
+  --nc-surface-elevated: #2A3550;
+
+  /* Navigation */
+  --nc-navbar-bg: #0c1525;
+  --nc-sidebar-bg: #1c0808;
+  --nc-sidebar-active-bg: rgb(0 184 219 / 13%);
+
+  /* Borders */
+  --nc-border: #2A3550;
+  --nc-border-color: #A5B4C3;
+  --nc-border-strong: #3C4A65;
+  --nc-border-gold: rgb(0 184 219 / 25%);
+
+  /* Text */
+  --nc-text: #F8FAFC;
+  --nc-text-primary: #F8FAFC;
+  --nc-text-secondary: #B6C0D0;
+  --nc-text-muted: #8B95A8;
+  --nc-text-inverse: #0F172B;
+
+  /* Hover */
+  --nc-hover-bg: #202C43;
+  --nc-hover-border: #00B8DB;
+
+  /* Inputs */
+  --nc-input-bg: #1A2338;
+  --nc-input-text: #F8FAFC;
+  --nc-input-placeholder: #8B95A8;
+--nc-input-border: #64748B;
+  --nc-input-focus: #00B8DB;
+
+  /* Tables */
+  --nc-table-header: #202C43;
+  --nc-table-row: #1A2338;
+  --nc-table-row-hover: #202C43;
+  --nc-table-border: #2A3550;
+
+  /* Shadows */
+  --nc-shadow-card:
+    0 6px 24px rgb(0 0 0 / 20%),
+    0 1px 3px rgb(0 0 0 / 15%);
+
+  --nc-shadow-hover:
+    0 12px 32px rgb(0 0 0 / 30%),
+    0 0 0 1px rgb(0 184 219 / 15%);
+
+  --nc-shadow-navbar:
+    0 4px 20px rgb(0 0 0 / 25%);
+
+  --nc-shadow-gold:
+    0 4px 22px rgb(0 184 219 / 16%);
+
+  /* Status Backgrounds */
+  --nc-success-bg: rgb(0 201 80 / 13%);
+  --nc-pending-bg: rgb(240 177 0 / 13%);
+  --nc-error-bg: rgb(251 44 54 / 13%);
+  --nc-info-bg: rgb(0 184 219 / 13%);
+
+  /* Interactive Backgrounds */
+  --nc-button-text: #0F172B;
+  --nc-outline-hover-bg: rgb(0 184 219 / 12%);
+}
+
+
+/* =========================================================
+   04. GLOBAL RESET
+========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+html {
+  font-family: var(--nc-font);
+  scroll-behavior: smooth;
+}
+
+body {
+  padding: 0;
+  font-family: var(--nc-font);
+  background: var(--nc-page-bg);
+  background-attachment: fixed;
+  color: var(--nc-text-primary);
+  -webkit-font-smoothing: antialiased;
+
+  transition:
+    background-color var(--nc-transition),
+    color var(--nc-transition);
+}
+
+#root {
+  max-width: none;
+  text-align: left;
+  background: transparent;
+  color: var(--nc-text-primary);
+}
+
+/* Global Typography */
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgb(0 184 219 / 25%);
+  color: var(--nc-text-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--nc-primary);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   05. SHARED CARDS
+========================================================= */
+
+.nc-card {
+  background: var(--nc-surface);
+  border: 1px solid var(--nc-border-color);
+  border-radius: var(--nc-radius-lg);
+  box-shadow: var(--nc-shadow-card);
+
+  transition:
+    background var(--nc-transition),
+    border-color var(--nc-transition),
+    box-shadow var(--nc-transition),
+    transform var(--nc-transition);
+}
+
+.nc-card:hover {
+  box-shadow: var(--nc-shadow-hover);
+}
+
+/* Premium Card */
+
+.nc-card-premium {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--nc-border-gold);
+  background: var(--nc-surface);
+}
+
+.nc-card-premium::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--nc-primary),
+    var(--nc-primary-light),
+    transparent
+  );
+
+  opacity: 0.85;
+}
+
+
+/* =========================================================
+   06. PRIMARY BUTTONS
+========================================================= */
+
+.nc-button-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 42px;
+  padding: 11px 18px;
+
+  border: 1px solid transparent;
+  border-radius: var(--nc-radius-md);
+
+  background: linear-gradient(
+    135deg,
+    #00B8DB 0%,
+    #0092B8 100%
+  );
+
+  color: #0F172B;
+
+  font: 600 14px var(--nc-font);
+  cursor: pointer;
+
+  box-shadow:
+    0 4px 14px rgb(0 184 219 / 18%);
+
+  transition:
+    background var(--nc-transition),
+    transform var(--nc-transition),
+    box-shadow var(--nc-transition);
+}
+
+.nc-button-primary:hover {
+  background: linear-gradient(
+    135deg,
+    #55D5EB,
+    #00B8DB,
+    #0092B8
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 7px 20px rgb(0 184 219 / 25%);
+}
+
+.nc-button-primary:active {
+  transform: translateY(0);
+}
+
+.nc-button-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+
+/* Secondary Button */
+
+.nc-button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 42px;
+  padding: 11px 18px;
+
+  border: 1px solid var(--nc-border-color);
+  border-radius: var(--nc-radius-md);
+
+  background: var(--nc-surface);
+  color: var(--nc-text-primary);
+
+  font: 500 14px var(--nc-font);
+  cursor: pointer;
+
+  transition: all var(--nc-transition);
+}
+
+.nc-button-secondary:hover {
+  background: var(--nc-hover-bg);
+  border-color: var(--nc-border-strong);
+}
+
+
+/* Cyan Outline Button */
+
+.nc-button-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 42px;
+  padding: 11px 18px;
+
+  border: 1px solid var(--nc-primary);
+  border-radius: var(--nc-radius-md);
+
+  background: transparent;
+  color: var(--nc-primary);
+
+  font: 500 14px var(--nc-font);
+  cursor: pointer;
+
+  transition: all var(--nc-transition);
+}
+
+.nc-button-outline:hover {
+  background: var(--nc-outline-hover-bg);
+  box-shadow: var(--nc-shadow-gold);
+}
+
+
+/* =========================================================
+   07. INPUTS & FORMS
+========================================================= */
+
+.nc-input {
+  width: 100%;
+  min-height: 44px;
+
+  padding: 10px 12px;
+
+  border: 1px solid var(--nc-input-border);
+  border-radius: var(--nc-radius-md);
+
+  background: var(--nc-input-bg);
+  color: var(--nc-input-text);
+
+  font: 400 14px var(--nc-font);
+  outline: none;
+
+  transition:
+    background var(--nc-transition),
+    color var(--nc-transition),
+    border-color var(--nc-transition),
+    box-shadow var(--nc-transition);
+}
+
+.nc-input::placeholder {
+  color: var(--nc-input-placeholder);
+}
+
+.nc-input:hover {
+  border-color: var(--nc-border-strong);
+}
+
+.nc-input:focus {
+  border-color: var(--nc-primary);
+
+  box-shadow:
+    0 0 0 3px rgb(0 184 219 / 13%);
+}
+
+.nc-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* Select */
+
+.nc-select {
+  width: 100%;
+  min-height: 44px;
+
+  padding: 10px 36px 10px 12px;
+
+  border: 1px solid var(--nc-input-border);
+  border-radius: var(--nc-radius-md);
+
+  background: var(--nc-input-bg);
+  color: var(--nc-input-text);
+
+  font: 400 14px var(--nc-font);
+  cursor: pointer;
+  outline: none;
+
+  transition: all var(--nc-transition);
+}
+
+.nc-select:focus {
+  border-color: var(--nc-primary);
+  box-shadow: 0 0 0 3px rgb(0 184 219 / 13%);
+}
+
+
+/* Textarea */
+
+.nc-textarea {
+  width: 100%;
+  min-height: 110px;
+  padding: 12px;
+
+  border: 1px solid var(--nc-input-border);
+  border-radius: var(--nc-radius-md);
+
+  background: var(--nc-input-bg);
+  color: var(--nc-input-text);
+
+  font: 400 14px var(--nc-font);
+  resize: vertical;
+  outline: none;
+
+  transition: all var(--nc-transition);
+}
+
+.nc-textarea:focus {
+  border-color: var(--nc-primary);
+  box-shadow: 0 0 0 3px rgb(0 184 219 / 13%);
+}
+
+
+/* =========================================================
+   08. SIDEBAR
+========================================================= */
+
+.nc-sidebar {
+  background: var(--nc-sidebar-bg);
+  border-right: 1px solid var(--nc-border-color);
+  transition: background var(--nc-transition);
+}
+
+.nc-sidebar-logo {
+  color: var(--nc-text-primary);
+}
+
+.nc-sidebar-logo span {
+  color: var(--nc-primary);
+}
+
+.nc-sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 11px 14px;
+
+  border: 1px solid transparent;
+  border-radius: var(--nc-radius-md);
+
+  color: var(--nc-text-secondary);
+  background: transparent;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all var(--nc-transition);
+}
+
+.nc-sidebar-item:hover {
+  color: var(--nc-primary);
+  background: var(--nc-hover-bg);
+}
+
+.nc-sidebar-item.active,
+.nc-sidebar-item[aria-current="page"] {
+  color: var(--nc-primary);
+  background: var(--nc-sidebar-active-bg);
+  border-color: var(--nc-border-gold);
+  box-shadow: inset 3px 0 0 var(--nc-primary);
+}
+
+.nc-sidebar-item.active svg,
+.nc-sidebar-item[aria-current="page"] svg {
+  color: var(--nc-primary);
+}
+
+
+/* =========================================================
+   09. NAVBAR
+========================================================= */
+
+.nc-navbar {
+  background: var(--nc-navbar-bg);
+  border-bottom: 1px solid var(--nc-border-color);
+
+  box-shadow: var(--nc-shadow-navbar);
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  transition:
+    background var(--nc-transition),
+    border-color var(--nc-transition);
+}
+
+.nc-navbar-icon {
+  color: var(--nc-text-secondary);
+  transition: color var(--nc-transition);
+}
+
+.nc-navbar-icon:hover {
+  color: var(--nc-primary);
+}
+
+
+/* =========================================================
+   10. TABLES
+========================================================= */
+
+.nc-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+
+  border: 1px solid var(--nc-border-color);
+  border-radius: var(--nc-radius-lg);
+
+  background: var(--nc-surface);
+}
+
+.nc-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  color: var(--nc-text-primary);
+}
+
+.nc-table thead {
+  background: var(--nc-table-header);
+}
+
+.nc-table th {
+  padding: 15px 16px;
+
+  color: var(--nc-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+
+  border-bottom: 1px solid var(--nc-table-border);
+  white-space: nowrap;
+}
+
+.nc-table td {
+  padding: 15px 16px;
+
+  color: var(--nc-text-primary);
+  font-size: 14px;
+
+  border-bottom: 1px solid var(--nc-table-border);
+}
+
+.nc-table tbody tr {
+  background: var(--nc-table-row);
+  transition: background var(--nc-transition);
+}
+
+.nc-table tbody tr:hover {
+  background: var(--nc-table-row-hover);
+}
+
+.nc-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   11. STATUS BADGES
+========================================================= */
+
+/* Status Text */
+
+.nc-status-success {
+  color: var(--nc-success);
+}
+
+.nc-status-pending {
+  color: var(--nc-pending);
+}
+
+.nc-status-error {
+  color: var(--nc-error);
+}
+
+.nc-status-info {
+  color: var(--nc-info);
+}
+
+
+/* Status Backgrounds */
+
+.nc-badge-success {
+  color: var(--nc-success);
+  background: var(--nc-success-bg);
+}
+
+.nc-badge-pending {
+  color: var(--nc-pending);
+  background: var(--nc-pending-bg);
+}
+
+.nc-badge-error {
+  color: var(--nc-error);
+  background: var(--nc-error-bg);
+}
+
+.nc-badge-info {
+  color: var(--nc-info);
+  background: var(--nc-info-bg);
+}
+
+
+/* =========================================================
+   12. CYAN ACCENTS & EFFECTS
+========================================================= */
+
+/* Cyan Text */
+
+.nc-text-gold {
+  color: var(--nc-primary);
+}
+
+.nc-text-cyan {
+  color: var(--nc-primary);
+}
+
+
+/* Cyan Border */
+
+.nc-border-gold {
+  border: 1px solid var(--nc-border-gold);
+}
+
+.nc-border-cyan {
+  border: 1px solid var(--nc-border-gold);
+}
+
+
+/* Cyan Glow */
+
+.nc-gold-glow {
+  box-shadow: var(--nc-gold-glow);
+}
+
+.nc-gold-glow:hover {
+  box-shadow: var(--nc-gold-glow-strong);
+}
+
+.nc-cyan-glow {
+  box-shadow: var(--nc-gold-glow);
+}
+
+.nc-cyan-glow:hover {
+  box-shadow: var(--nc-gold-glow-strong);
+}
+
+
+/* Cyan Gradient Text */
+
+.nc-gold-gradient-text {
+  background: linear-gradient(
+    110deg,
+    #0092B8 0%,
+    #00B8DB 45%,
+    #55D5EB 65%,
+    #0092B8 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nc-cyan-gradient-text {
+  background: linear-gradient(
+    110deg,
+    #0092B8 0%,
+    #00B8DB 45%,
+    #55D5EB 65%,
+    #0092B8 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* Premium Cyan Divider */
+
+.nc-gold-divider {
+  height: 1px;
+  border: none;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--nc-primary),
+    transparent
+  );
+}
+
+.nc-cyan-divider {
+  height: 1px;
+  border: none;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--nc-primary),
+    transparent
+  );
+}
+
+
+/* =========================================================
+   13. DROPDOWNS & POPOVERS
+========================================================= */
+
+.nc-dropdown {
+  background: var(--nc-surface-elevated);
+  border: 1px solid var(--nc-border-color);
+  border-radius: var(--nc-radius-md);
+
+  box-shadow: var(--nc-shadow-hover);
+
+  color: var(--nc-text-primary);
+  overflow: hidden;
+}
+
+.nc-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 14px;
+
+  color: var(--nc-text-secondary);
+  cursor: pointer;
+
+  transition: all var(--nc-transition);
+}
+
+.nc-dropdown-item:hover {
+  background: var(--nc-hover-bg);
+  color: var(--nc-primary);
+}
+
+
+/* =========================================================
+   14. CHECKBOXES & CHECKED STATES
+========================================================= */
+
+.nc-checkbox {
+  accent-color: var(--nc-primary);
+  cursor: pointer;
+}
+
+.nc-checkbox:focus-visible {
+  outline: 2px solid var(--nc-primary);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   15. SCROLLBAR
+========================================================= */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--nc-border-strong) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--nc-border-strong);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nc-primary);
+}
+
+
+/* =========================================================
+   16. MUTED TEXT & UTILITIES
+========================================================= */
+
+.nc-muted {
+  color: var(--nc-text-secondary);
+}
+
+.nc-text-primary {
+  color: var(--nc-text-primary);
+}
+
+.nc-surface {
+  background: var(--nc-surface);
+}
+
+.nc-page {
+  background: var(--nc-page-bg);
+}
+
+.nc-hover:hover {
+  background: var(--nc-hover-bg);
+}
+
+.nc-transition {
+  transition: all var(--nc-transition);
+}
+
+
+
+
+
+
+
+
+/* =========================================================
+   17. ACCESSIBILITY & REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+
+
+
+
+/* =========================================================
+   18. GLOBAL INPUT BORDER IMPROVEMENTS
+========================================================= */
+
+input:not([type="checkbox"])
+     :not([type="radio"])
+     :not([type="hidden"]) {
+  /* Reserved */
+}
+
+/* Input fields, dropdowns and textareas */
+:is(input, select, textarea).border,
+.nc-input {
+  border-color: var(--nc-input-border);
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+/* Input containers with icons */
+div.border:has(> input:not([type="checkbox"]):not([type="radio"])),
+form.border:has(> input[type="search"]) {
+  border-color: var(--nc-input-border);
+}
+
+/* Hover state */
+:is(input, select, textarea).border:not(:disabled):hover,
+.nc-input:not(:disabled):hover {
+  border-color: var(--nc-primary-hover);
+}
+
+/* Focus state */
+:is(input, select, textarea).border:focus,
+.nc-input:focus,
+div.border:has(> input:focus),
+form.border:has(> input[type="search"]:focus) {
+  border-color: var(--nc-primary);
+}
+
+/* Disabled state */
+:is(input, select, textarea):disabled {
+  cursor: not-allowed;
+}
+
+
+
+
+
+/* =========================================================
+   19. GLOBAL SELECT DROPDOWN ARROWS
+========================================================= */
+
+select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  padding-right: 44px;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 20px;
+}
